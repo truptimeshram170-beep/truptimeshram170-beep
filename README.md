@@ -40,4 +40,14 @@ An end-to-end data analytics project using Brazilian E-Commerce (Olist) dataset.
 - Customer Review Analysis
 - Monthly Orders Trend
 
-[View Project Repository](https://github.com/truptimeshram170-beep/Ecommerce-Business-Analytics)
+[View Project Repository](https://github.com/truptimeshram170-beep/Ecommerce-Business-Analytics) 
+
+## 🎓 Education
+
+**Bachelor of Technology (B.Tech) – Computer Engineering**
+
+Rashtrasant Tukadoji Maharaj Nagpur University (RTMNU)
+
+Madhukarrao Pandav College of Engineering, Bhilewada, Bhandara
+
+Expected Graduation: 2028
