@@ -10,3 +10,17 @@ Currently, I am improving my skills in Excel, SQL, Power BI, and Python through 
 
 ### 🎯 Career Goal
 To start my career as a Data Analyst and grow in the field of Business Analytics.
+
+## 🛠️ Technical Skills
+
+- **Microsoft Excel:** Data Cleaning, Data Analysis, Dashboard Creation
+- **SQL (MySQL):** Data Queries, Joins, Aggregations
+- **Power BI:** Data Visualization, Interactive Dashboards
+- **Python:** Pandas, Data Analysis, Data Cleaning
+
+## 📊 Areas of Interest
+
+- Data Analytics
+- Business Analytics
+- Data Visualization
+- Business Intelligence
