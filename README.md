@@ -24,3 +24,20 @@ To start my career as a Data Analyst and grow in the field of Business Analytics
 - Business Analytics
 - Data Visualization
 - Business Intelligence
+
+## 🚀 Featured Project
+
+### E-Commerce Business Analytics
+
+An end-to-end data analytics project using Brazilian E-Commerce (Olist) dataset.
+
+**Tools Used:** Excel, SQL, Python, Power BI
+
+**Project Highlights:**
+- Customer Analysis
+- Order Delivery Performance
+- Payment Method Analysis
+- Customer Review Analysis
+- Monthly Orders Trend
+
+[View Project Repository](https://github.com/truptimeshram170-beep/Ecommerce-Business-Analytics)
